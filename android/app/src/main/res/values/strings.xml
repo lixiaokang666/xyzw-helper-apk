@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">XYZW Helper</string>
+    <string name="title_activity_main">XYZW Helper</string>
+    <string name="package_name">com.xyzw.helper</string>
+    <string name="custom_url_scheme">com.xyzw.helper</string>
+</resources>
